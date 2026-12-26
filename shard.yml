@@ -1,0 +1,7 @@
+name: ara4482
+version: 1.0.0
+description: ARA 4482 Chronicler Spoken Word & Slam reading agent (Crystal core, trilingual, local-first)
+authors:
+  - Allyson
+crystal: '>= 1.10.0'
+license: MIT
